@@ -4,7 +4,7 @@ const FetchApi = () => {
   const [news, setNews] = useState([]);
   const fetchNews = async () => {
     axios
-      .get("http://localhost:4000/api/news?country=pk&category=general")
+      .get("https://axios-news-backend.onrender.com/api/news")
 
       .then((response) => {
         setNews(response.data.articles);
