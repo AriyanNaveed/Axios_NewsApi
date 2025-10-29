@@ -4,9 +4,8 @@ const FetchApi = () => {
   const [news, setNews] = useState([]);
   const fetchNews = async () => {
     axios
-      .get(
-        "https://gnews.io/api/v4/top-headlines?country=pk&category=general&apikey=8fa08ab21591dca267c7c57e031e2b54"
-      )
+      .get("http://localhost:4000/api/news?country=pk&category=general")
+
       .then((response) => {
         setNews(response.data.articles);
       });
